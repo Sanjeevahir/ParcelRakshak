@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test / coverage
+coverage/
+
+# Database backups
+*.backup
+*.backup.*
+*.dump
+*.sha256
+
+# Generated test reports
+phase-7.4-results.json
+integration-results.csv
+
+# Private evidence and uploaded files
+uploads/
+**/uploads/
+
+# Database backups
+backups/
+*.backup
+*.dump
+*.bak
+deployment-schema.sql
+
+# Private credentials and certificates
+*.pem
+*.key
+
+# Archives
+*.zip
+*.7z
+
+# Generated test reports
+phase-*-results.json
